@@ -1,16 +1,14 @@
-## Hi there 👋
+# Muhammad Qasim 👋
+Frontend Developer | React.js | Next.js | TypeScript | Tailwind CSS  
+📍 Lahore, Pakistan  
+📧 m.qasim.dev7@gmail.com  
 
-<!--
-**MUHAMMADQASIM7/MUHAMMADQASIM7** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Skills
+- React.js | Next.js | Tailwind CSS | TypeScript
+- Firebase | REST APIs
+- Responsive UI & clean design
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projects
+- [Portfolio Website](link)
+- [Dashboard Admin Panel](link)
+- [Business Management App](link)
